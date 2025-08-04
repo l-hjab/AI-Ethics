@@ -1,4 +1,3 @@
-# AI-Ethics
 # COMPAS Recidivism Bias Analysis with AI Fairness 360
 
 ## 📘 Project Overview
